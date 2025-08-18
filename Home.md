@@ -5,5 +5,9 @@ Cilj ovog projektnog zadatka je da se instalira OMNeT++ sa pratećim INET paketo
         https://inet.omnetpp.org/docs/showcases/tsn/index.html
  Sve eksperimente potrebno je pokrenuti u lokalnom razvojnom okruženju i usporediti rezultate sa onima sa sajta.
 
-## Instalcija OMNeT++ simulatora i INET frameworka
+# Instalcija OMNeT++ simulatora i INET frameworka
+
+Prije nego sto krenmo u instalaciju simulacijskog okruženja potrebno je da inastaliramo opp_env Package Manager, alat koji automatizuje instalaciju OMNeT++ simulacijskog okruženja i pratećih paketa.
+
+
 

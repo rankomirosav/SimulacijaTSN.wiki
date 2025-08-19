@@ -29,6 +29,14 @@ Projekat u OMNeT++ simulatoru kreiramo na tko što idemo: File -> New -> OMNeT++
 Da bi INET framework bio dostupan u projktu potrebno ga je ukjučiti, a to radimo tako što idemo: Desni klik na projekat -> Properties -> OmNeT++ -> Project References i onda izaberemo ```inet``` projekat za referencu.
 Da bi smo izvršili reprodukciju eksperimenata najbolji savjet je da foldere koji sadrže eksperimente koji nam trebaju prekopiramo u novi projekta s ćiljem da uvijek imamo originalnu verziju prmjera, a tako ćemo napraviti i ovde.
 
+
+
+
+# test
+
+
+
+https://github.com/rankomirosav/SimulacijaTSN/blob/main/docs/test.md
  
 
 

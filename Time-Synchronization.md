@@ -50,6 +50,65 @@ U slučajevima kada sihronizacija ne postoji, konstantno odstupanje časovnika z
 
 <img width="714" height="355" alt="Image" src="https://github.com/user-attachments/assets/ce45bd39-df15-4d92-bccf-b98b2ff2c806" />
 
+# Using gPTP
+Cilj ovoga eksperimenta je da se pokaže kako se sihronizuju časovnici u mreži korištenjem gPTP protokla.U okviru gPTP protokola, vrijeme koje mjere časovnici na više uređaja se sinhronizuje sa master časovnoikom unutar jednog gPTP vremenskog domena. Mreža može imati više gPTP vremenskih domena, tj. čvorovi mogu sinhronizovati više časovnika sa više master časovnika radi redundanse (npr. ako jedan master sat otkaže ili postane nedostupan zbog prekida veze, čvorovi i dalje mogu imati sinhronizovano vrijeme). Svaki vremenski domen sadrži jedan master časovnik i proizvoljan broj slave časovnika. Protokol sinhronizuje slave časovnike sa časovnikom master uredjaja slanjem sync poruka od master čvorova ka slave čvorovima.
+
+## One Master Clock
+
+U ovoj konfiguraciji topologija mreže je stablo koje se sastoji iz master čvora koje je preko tsnSwitch-a povezano sa dvije krajnje stanice prikazano na slici ispod.
+
+<img width="294" height="392" alt="Image" src="https://github.com/user-attachments/assets/c3c053a1-f411-47e7-988f-f7cef9e2ceb0" />
+
+Na narednoj slici prikazano je odstupanje svih časovnika, tako što je prikazana razlika u vremenu časovnika u odnosu na simulacijono vrijeme,te vidimo da razlika raste za glavni časovnik, dok svi ostali pomoćni časovnici periodično sihronizuju sa glavnim.
+
+<img width="714" height="265" alt="Image" src="https://github.com/user-attachments/assets/3989612a-2033-4408-a7b7-0aad0968f5f3" />  
+
+## Primary and Hot-Standby Master Clocks
+
+U ovom eksperimentu topologija stabla mreže je dotatno proširena i prikazana na narednoj slici.Mreža sadrži jedan primarni glavni časovnik i jedan rezervni (hot-standby) glavni časovnik. Oba glavna sata imaju sopstvene domene za sinhronizaciju vremena. Svi switch-evi i uređaji posjeduju po dva , pri čemu se svaki od njih sinhronizuje posebno sa jednim od glavnih časovnika. Jedina veza između ova dva vremenska domena nalazi se u rezervnom glavnom časovniku, koji je takođe sinhronizovan sa primarnim glavnim časovnikom. Ova veza u suštini dovodi do potpune sinhronizacije oba vremenska domena i omogućava neprimjetno preuzimanje u slučaju otkaza primarnog glavnog časovnika. 
+
+<img width="679" height="369" alt="Image" src="https://github.com/user-attachments/assets/e90440b2-8aae-4c65-a392-ad08ccd4b885" />
+
+U nastavku ćemo prikazati grfikon odstupanja dva glavna sata i vremena simulacije, 
+
+<img width="714" height="265" alt="Image" src="https://github.com/user-attachments/assets/f9c20357-bde8-41d1-91c4-4f7bed6e8813" />
+
+te odstupanje časovnika u vremenskom domenu 0(primarni glavni časovnik).
+<img width="714" height="265" alt="Image" src="https://github.com/user-attachments/assets/aa04d375-3f97-4bc8-80a2-96b706899aa6" />
+
+Odstupanje časovnika za domen 1 nećemo prikazivati ali očekivano imamo da rezervni glavni časovnik odstupa od primarnog glavnog časovnika.
+
+## Two Master Clocks Exploiting Network Redundancy
+
+U ovom primjeru topologija mreže je prsten i prikazana je na slici ispod. Primarni glavni časovnik i rezervni glavni časovnik imaju po dva odvojena vremenska domena. Jedan vremenski domen koristi smjer kazaljke na satu, a drugi suprotni smjer u prstenastoj topologiji kako bi se vrijeme časovnika distribuiralo kroz mrežu. Ovaj pristup obezbjeđuje zaštitu od kvara primarnog glavnog čvora i od kvara jedne veze u prstenu, jer se svi switch-evi mogu dostići u oba smjera putem jednog od vremenskih domena oba glavna sata.
+
+<img width="887" height="544" alt="Image" src="https://github.com/user-attachments/assets/3e27aeed-1009-4286-91b5-9b7e2a81705b" />
+
+Redundancija sinhronizacije vremena u prstenastoj topologiji se postiže korištenjem primarnog i rezervnog glavnog časovnika, pri čemu svaki časovnik ima po dva vremenska domena koji distribuiraju vrijeme u oba smjera prstena. Switch-evi i uređaji imaju po četiri domena i sinhronizuju svoje časovnike sa oba glavna časovnika. Ovaj pristup omogućava neprekidnu sinhronizaciju čak i u slučaju otkaza primarnog čvora ili prekida veze u prstenu.Na sledećoj slici prikazan je graf odstupanja glavnih časvnika u mrežin gdje vidimo da se časovnici rezervnog glavnog čvora periodično sihronizuju sa vremenom primarnog glavnog čvora.
+
+<img width="714" height="265" alt="Image" src="https://github.com/user-attachments/assets/92e45d25-eb27-4411-9498-8bd781a04ab5" />
+
+Na sledećoj slici prikazan je graf odstupanja časovnika u domenu 0, kao što možemo vidjeti svi časovnici se sihronizuju sa primarnim glavnim časovnikom. Ofseti vrijednosti vremena su izmedju domena, pa se sihronizuju u isto vrijeme.
+
+<img width="714" height="265" alt="Image" src="https://github.com/user-attachments/assets/cbf3036f-3ca0-4719-92a0-ba4d2fc3f781" />
+
+Za ostale domene dobijaju se slični rezultati kao na sajtu, pa ih nećemo prikazivati.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
 
 
 

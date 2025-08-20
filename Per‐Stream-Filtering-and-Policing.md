@@ -4,7 +4,7 @@ Svi primjeri nalaze se u inet projektu na putanji: ```inet/showcases/tsn/streamf
 
 # Token Bucket based Policing
 
-Cilj ovog primjera jeste da demonstriramo mehanizam za nadzor korištenjem ulančane **tocken bucket** mehanizme, a to nam omogućava određivanje zagarantovanih brzina prenosa i burst size. Tomologija mreže prikazana je slici ispod i sastoji se iz klijenta i srvera koji su povezani preko switcha.
+Cilj ovog primjera jeste da demonstriramo mehanizam za nadzor korištenjem ulančane **tocken bucket** mehanizme, a to nam omogućava određivanje zagarantovanih brzina prenosa i burst size. Topologija mreže prikazana je slici ispod i sastoji se iz klijenta i srvera koji su povezani preko switcha.
 
 <img width="472" height="175" alt="Image" src="https://github.com/user-attachments/assets/ca72426c-84c2-4ca3-bf14-348833dbb742" />
 
@@ -29,8 +29,32 @@ Na narednoj slici prikazana je brzina prenosa dolaznog saobraćaja na aplikativn
 <img width="714" height="265" alt="Image" src="https://github.com/user-attachments/assets/7238e0e5-7435-472a-aca2-91e950642fb6" />
 
 
+# Statistical Policing
 
+ Topologija mreže je ista kao u prvom primjer. U ovoj konfiguraciji koristimo mjerač brzine sa kliznim prozorom u kombinaciji sa statističkim ograničivačem brzine. Prvi mjeri protok sabiranjem bajtova paketa tokom vremenskog prozora, dok drugi odbacuje pakete na probabilistički način upoređujući izmjerenu brzinu prenosa sa maksimalno dozvoljenom brzinom. Na narednim slikama dati je grafički prikaz dobijenih reziltata, rezultati su slični onimma u prvom primjeru.
+Rezultati eksperimenta se u maloj mjeri razlikuju od onih sa sajta, skori zanemarivo.
 
+<img width="714" height="265" alt="Image" src="https://github.com/user-attachments/assets/4a2e8854-2978-4fa7-9ff6-dff28695d71c" />
+
+<img width="714" height="265" alt="Image" src="https://github.com/user-attachments/assets/267a140a-1d09-4936-a6f9-e9dafecc37f2" />
+
+<img width="714" height="265" alt="Image" src="https://github.com/user-attachments/assets/2d18c5f0-49a8-4245-92fa-b6733de2cd0c" />
+
+<img width="714" height="265" alt="Image" src="https://github.com/user-attachments/assets/21355d18-48f9-447c-b50f-31950f5b49cd" />
+
+#  Peeking Under the Hood
+
+Cilj ovog eksperimenta je pokazati da moduli za fltriranje i nadzor mogu raditi izvan konteksta mrežnog čvora. Takvo nešto može olakšati sastavljanje i provjeru specifičnih složenih ponašanjanfiltriranja i nadzora, koju može biti teško replicirati u kompletnoj mreži. U konfiguraciji su direktno povezani moduli za filtriranje po toku sa više izvora paketa. Na sledećoj slici dat je prikaz mreže, koji se izgledom razlikuje od onoga na sajtu ali je u suštini isto jer su u konfiguracijonom fajlu definisana tri izvora.
+
+<img width="964" height="282" alt="Image" src="https://github.com/user-attachments/assets/cb6ca5ab-4c45-4af7-acae-af2d4bbc5584" />
+
+Na sledićim slikama dati su grafički prikazi brizina prenosa sve tri kalse saobraćaja.
+
+<img width="714" height="265" alt="Image" src="https://github.com/user-attachments/assets/4457b4fe-1387-41ba-99de-84a34aec5cb3" />
+
+<img width="714" height="265" alt="Image" src="https://github.com/user-attachments/assets/f7f3bac5-18f4-4fdb-8f93-18bfdc3d1db8" />
+
+<img width="714" height="265" alt="Image" src="https://github.com/user-attachments/assets/9fbb8269-7647-482e-b71c-ba810364d11b" />
 
 
 

@@ -35,6 +35,41 @@ Na sledećoj slici je  dijagram koji prikazuje već uobličen saobraćaj, mjeren
 <img width="714" height="265" alt="Image" src="https://github.com/user-attachments/assets/31592cb0-c51f-4f77-9325-d3573deef46b" />
  
 
+# Credit-Based Shaping
+
+Uobličavač zasnovan na kreditu tokova(CBS), je uobličavač kod kojeg se svakom od tokova dodjeljuje kredit koji se inkrementuje ili dekramentuje u zavisnosti od toga koliko se opslužuje saobraćaj koji pripada pojedinom toku. CBS predstavlja elegantno riješenje kojim se spriječava potiskivanje saobraćaja nižeg prioriteta, jer zaustavlja burst prenos okvira tokova sa višim prioritetom. Na narednoj slici je dat prikaz topologije mreže na kojoj će se raditi eksperiment na ovu temu.
+
+<img width="503" height="120" alt="Image" src="https://github.com/user-attachments/assets/d2195b0a-e0e8-4b13-bfb1-b102c39fa0f6" />
+
+Na sledećem dijagramu dat je prikaz brzine prenosa odalznog saobraćaja na aplikativnom nivou kod klijenta. Vidimo da brzina prenosa varira nasumično tokom vremena za obe klase saobraćaja, dok su prosječne vrijednosti ostale iste.
+
+<img width="714" height="265" alt="Image" src="https://github.com/user-attachments/assets/70cd5135-1c96-489c-b540-b8f33706432c" />
+
+Sledići dijagram prikazuje brzinu prenosa dolaznog saobraćaja u uobličivače saobraćaja. Ova brzina prenosa je mjerena unutar odlaznog mrežnog interfejsa switch-a, vidimo da se dijagaram donekle razlikujeod prethodnog jer je saobraćaj već unurar switch-a i mjeren je na drugačijem sloju protokola.
+
+<img width="714" height="265" alt="Image" src="https://github.com/user-attachments/assets/dd737ee7-ce14-4561-b260-9431b57e321a" />
+
+Naredni dijagram prkikazuje przinu prenosa već uobličenog sobraćaja. Ova brzina prenosa je još uvijek mjerena unutar odlaznog mrežnog interfejsa switch-a, ali na drugoj lokaciji. Kao što je očigledno, nasumično varirajuća brzina dolaznog saobraćaja ovdje je već transformisana u prilično stabilnu brzinu prenosa.
+
+<img width="714" height="265" alt="Image" src="https://github.com/user-attachments/assets/e9d7721e-e3ee-40f7-ad00-3db246c91843" />
+
+Na sledećem dijagramu dat je prikaz dužine redova čekanja klasa saobraćaja u odalznom mrežnom interfejsu switch-a. Vidimo da dužine redova rastu tokom vremena jer je brzina dolaznog saobraćaja u uobličivačima veća od brzine odlaznog saobraćaja, a paketi nisu odbačeni.
+
+<img width="726" height="265" alt="Image" src="https://github.com/user-attachments/assets/58ce6907-c634-444e-9ef8-c2adce35d3b2" />
+
+Na sledećoj slici je prikaz dijagrama koji prikazuje stanja prenosa i stanja kapija CBS-a, vidimo da se dosta razlikuje u odnosu na TAS.
+
+<img width="726" height="265" alt="Image" src="https://github.com/user-attachments/assets/f9bdf65b-f02a-4628-a407-806a51a5c10b" />
+
+Sljedeći dijagram prikazuje veze između broja kredita, stanja kapija algoritma za odabir prenosa zasnovanog na kreditima i stanja prenosa odlaznog mrežnog interfejsa za obje klase saobraćaja.
+
+<img width="726" height="265" alt="Image" src="https://github.com/user-attachments/assets/e33d2ef9-0182-4e4b-93cd-d7680514041a" />
+
+Na sledećem dijagramu prikazana je brzina prenosa dolaznog saobraćaja na aplikativni nivo kod servera. Zbog toga što su mjerena vršena na različitim clojevima protokola, imamo da se brzina prenosa razlikuje oda brzine prenosa odlaznog saobraćaja odgovarajućeg uobličivača saobrćaja.
+
+
+
+
 
 
 

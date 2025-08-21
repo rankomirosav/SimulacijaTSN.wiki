@@ -67,6 +67,8 @@ Sljedeći dijagram prikazuje veze između broja kredita, stanja kapija algoritma
 
 Na sledećem dijagramu prikazana je brzina prenosa dolaznog saobraćaja na aplikativni nivo kod servera. Zbog toga što su mjerena vršena na različitim clojevima protokola, imamo da se brzina prenosa razlikuje oda brzine prenosa odlaznog saobraćaja odgovarajućeg uobličivača saobrćaja.
 
+<img width="726" height="265" alt="Image" src="https://github.com/user-attachments/assets/e06a9641-6659-4132-90a0-be60fae9d4e9" />
+
 
 
 

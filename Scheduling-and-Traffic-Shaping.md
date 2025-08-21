@@ -163,7 +163,6 @@ Na sledećim dijagramima dati su prikazi koliko su dužine redova i koliko je vr
 
 
 
-
  
 
 

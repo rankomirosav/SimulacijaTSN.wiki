@@ -90,9 +90,23 @@ Na sledećem dijagramu je prikaz dužine redova saobraćajnih kalsa u izlaznom m
 
 <img width="726" height="265" alt="Image" src="https://github.com/user-attachments/assets/f4c3fca4-aee1-4735-bb26-db6061360f4a" />
 
-Sljedeći dijagram prikazuje odnose (za obe klase saobraćaja) između stanja kapija za prenos i stanja prenosa izlaznog mrežnog interfejsa.
+Sljedeći dijagram prikazuje odnose (za obe klase saobraćaja) između stanja kapija za prenos i stanja prenosa izlaznog mrežnog interfejsa. Vidimo da se ovaj dijagram dosta razlikuje od od onoga sa slajda.
 
 <img width="726" height="265" alt="Image" src="https://github.com/user-attachments/assets/276be3ee-9b68-446c-9104-0efa5a803559" />
+
+Na sledećem dijagramu je prikazana brzina prenosa dolaznog sobraćaja na aplikacijonom nivou kod servera. Kao i dosad vidimo da je brzina prenosa niža nego što je to bio slučaj kod brzine prenosa izlaznog saobrač+ćaja odgovarajućeg uobličivača.
+
+<img width="726" height="265" alt="Image" src="https://github.com/user-attachments/assets/1cbe5916-14c7-4878-9ca6-3f9f8f1ae75f" />
+
+Na sledećoj slici je prikaz dijagrama koji prikazuje stanja prenosa i stanja kapija ATS-a, vidimo da se dosta razlikuje u odnosu na TAS i CBS.
+
+<img width="726" height="265" alt="Image" src="https://github.com/user-attachments/assets/c37a9cc6-aa2e-4dfd-8361-c88518bcdbbc" />
+
+Na sledeća dva dijagram prikazaćemo još dijagram koji pokazuje koliko dugo paketi još moraju ostati u redu prije nego što budu poslani i dijagram koji pokazuje koliko je u datom trenutku dostupno tokena za slanje saobraćaja. Kada se broj tokena poveća – može se poslati više paketa, odnosno kada padne – saobraćaj se usporava ili zaustavlja.
+
+<img width="726" height="255" alt="Image" src="https://github.com/user-attachments/assets/f3253ec7-8ebb-4d12-9f9d-992582d02b8a" />
+
+<img width="726" height="255" alt="Image" src="https://github.com/user-attachments/assets/f3253ec7-8ebb-4d12-9f9d-992582d02b8a" />
 
 
 

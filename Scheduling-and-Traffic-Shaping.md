@@ -104,7 +104,7 @@ Na sledećoj slici je prikaz dijagrama koji prikazuje stanja prenosa i stanja ka
 
 Na sledeća dva dijagram prikazaćemo još dijagram koji pokazuje koliko dugo paketi još moraju ostati u redu prije nego što budu poslani i dijagram koji pokazuje koliko je u datom trenutku dostupno tokena za slanje saobraćaja. Kada se broj tokena poveća – može se poslati više paketa, odnosno kada padne – saobraćaj se usporava ili zaustavlja.
 
-<img width="726" height="255" alt="Image" src="https://github.com/user-attachments/assets/f3253ec7-8ebb-4d12-9f9d-992582d02b8a" />
+<img width="726" height="255" alt="Image" src="https://github.com/user-attachments/assets/6a1721ea-142e-41ef-b427-29d7444f5d8b" />
 
 <img width="726" height="255" alt="Image" src="https://github.com/user-attachments/assets/f3253ec7-8ebb-4d12-9f9d-992582d02b8a" />
 

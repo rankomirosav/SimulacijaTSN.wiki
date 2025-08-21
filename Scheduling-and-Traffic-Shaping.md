@@ -128,7 +128,43 @@ Na sledećem dijagramu dat je prikaz brzine prenosa već uobličenog saobraćaja
 
 Na sledećoj slici je prikaz dijagrama koji prikazuje stanja prenosa i stanja kapija , vidimo da se dosta razlikuje u odnosu na ostale, stim da je stanje prenosa slično kao kod ATS.
 
-<img width="1326" height="665" alt="Image" src="https://github.com/user-attachments/assets/7e4e5b60-31de-4f48-9c9c-d2c5c1061923" />
+<img width="726" height="265" alt="Image" src="https://github.com/user-attachments/assets/7e4e5b60-31de-4f48-9c9c-d2c5c1061923" />
+
+Na sledećem dijagramu dat je prikaz dužine redova uobličivača saobraćaja u izlaznom mrežnom interfejsu switch-a. vidimo da dužine redova rastu tokom vremena zbog  toga što je brzina dolaznog saobrćaja veća od brzine odalznog saobraćaja u uobličivaču.
+
+<img width="726" height="265" alt="Image" src="https://github.com/user-attachments/assets/83e32054-c0c0-4c00-b30a-7cdc8483ef87" />
+
+Sljedeći dijagram prikazuje odnose između broja kredita, stanja vrata algoritma za izbor prenosa zasnovan na kreditima i stanja prenosa izlaznog mrežnog interfejsa za  obe klase saobraćaja( best effort i video).
+
+<img width="726" height="265" alt="Image" src="https://github.com/user-attachments/assets/83e32054-c0c0-4c00-b30a-7cdc8483ef87" />
+
+U narednom dijagramu dat je prikaz brzine prenosa dolaznog sobraćaja na aplikacijonom novou kod servera. Zbog mjeranja na različitim slojevima protokola, imamo da je brzina prenosa nešto manja nego u slučaju izlaznog sobraćaja odgovarajućeg uobličivača.
+
+<img width="726" height="265" alt="Image" src="https://github.com/user-attachments/assets/f17a3867-7e65-45d5-a8cb-278e94dab9f6" />
+
+# Peeking Under the Hood
+
+Cilj ovog eksperimenta je da demonstrira da se moduli za raspoređivanje i uobličavanje saobraćaja mogu koristiti i izvan konteksta mrežnog čvora. Na taj način se može olakšati sastavljanje i verifikacija specifičnih složenih  ponašanje raspređivanje i uobličavanja saobraćaja, koju bi bil teško ponoviti u kompleksnoj mreži.
+ 
+Na sledećoj slici je dat prikaz mreže tri nezavisna izvora paketa koji su povezani na asihroni uobličivač preko multipleksera. U konfiguraciji su definisana sva tri izvora paketa.
+
+<img width="1571" height="314" alt="Image" src="https://github.com/user-attachments/assets/af2a9e62-dedf-43f6-99f6-c3535f477846" />
+
+Na sledećim dijagramima dati su prikazi koliko su dužine redova i koliko je vrijeme čekanja u tim redovima. Iz priloženog vidimo da se dijagrami razlikuju od onih prikazanih na sajtu.
+
+<img width="727" height="265" alt="Image" src="https://github.com/user-attachments/assets/6ea3e4e1-2f19-4a0d-ba03-8ddca681f4b3" />
+
+<img width="721" height="265" alt="Image" src="https://github.com/user-attachments/assets/7d81f984-dc61-4098-bd05-76b848cd0640" />
+
+
+
+
+
+
+
+
+
+ 
 
 
 

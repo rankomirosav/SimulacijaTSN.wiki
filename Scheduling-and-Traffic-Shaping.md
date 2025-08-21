@@ -65,9 +65,36 @@ Sljedeći dijagram prikazuje veze između broja kredita, stanja kapija algoritma
 
 <img width="726" height="265" alt="Image" src="https://github.com/user-attachments/assets/e33d2ef9-0182-4e4b-93cd-d7680514041a" />
 
-Na sledećem dijagramu prikazana je brzina prenosa dolaznog saobraćaja na aplikativni nivo kod servera. Zbog toga što su mjerena vršena na različitim clojevima protokola, imamo da se brzina prenosa razlikuje oda brzine prenosa odlaznog saobraćaja odgovarajućeg uobličivača saobrćaja.
+Na sledećem dijagramu prikazana je brzina prenosa dolaznog saobraćaja na aplikativni nivo kod servera. Zbog toga što su mjerena vršena na različitim slojevima protokola, imamo da se brzina prenosa razlikuje od brzine prenosa odlaznog saobraćaja odgovarajućeg uobličivača saobrćaja.
 
 <img width="726" height="265" alt="Image" src="https://github.com/user-attachments/assets/e06a9641-6659-4132-90a0-be60fae9d4e9" />
+
+# Asynchronous Shaping
+
+U ovom eksperimentu cilj je da demonstriramo rad asihronog uobličivača sobraćaja(ATS). Asihroni uobličavač sobraćaja bi trebao da obezbijedi slične preformanse kritičnuih komunikacijakao, kao i TAS ali bez zavisnosti od sihronog vremena o mreži. Dakle, ovaj upobličavač bi trebao da bude pouzdaniji jer će moći da radi ispravno i u situacijama kada lokalno vrijeme uređaja nije u sihronizaciji sa globalnim, mrežnim vremenom.
+Mrežna topolaogija je ista kao u prethodnom primjeru za CBS.
+
+U nastavku ćemo prikazati rezultate eksperimenta za ATS. Na narednoj slici je prikaz dijgrama sa brzinom prenosa izlaznog saobraćaja na aplikacijonom nivou kod klijenta. Vidimo da se brzina prenosa nasumiučno mijenja tokom vremena za obe klase saobraćaja, ali su prosječne vrijednosti ostale iste.
+
+<img width="726" height="265" alt="Image" src="https://github.com/user-attachments/assets/8346f56c-fa0b-4e6e-8b81-0713a42c69eb" />
+
+Sledići dijagram prikazuje brzinu prenosa dolaznog saobraćaja u okviru uobličivača saobraćaja. Brzina se mjeri unutar izlaznog mrežnog interfejsa switch-a. Iz razloga što se mjeri na drugačijem nivou protokola i zbog toga što je sobraćaj već u switch-u dijagram se malo razlikuje od prethodnog.
+
+<img width="726" height="265" alt="Image" src="https://github.com/user-attachments/assets/071d055f-eb8a-44da-853d-2f2eae09500d" />
+
+Na sledećem dijagramu je dat prikaz brzine prenosa već oblikovanog izlaznog saobraćaja uobličaivača saobraćaja. Vidimo da je nasumičana promjenjiva brzina prenosa ovde već transformisana u poprilično stabilnu brzinu prenosa.
+
+<img width="726" height="265" alt="Image" src="https://github.com/user-attachments/assets/2cdbabb5-6b3f-4288-8c58-dafb9a17ba7f" />
+
+Na sledećem dijagramu je prikaz dužine redova saobraćajnih kalsa u izlaznom mrežnom interfejsu switch-a. Pošto se paketi ne odbacuju i brzina prenosa dolaznog saobraćaja je veća od brzine prenosa odalaznog sobraćaja uobličivača imamo da dužine redova rastu tokom vremena.
+
+<img width="726" height="265" alt="Image" src="https://github.com/user-attachments/assets/f4c3fca4-aee1-4735-bb26-db6061360f4a" />
+
+Sljedeći dijagram prikazuje odnose (za obe klase saobraćaja) između stanja kapija za prenos i stanja prenosa izlaznog mrežnog interfejsa.
+
+<img width="726" height="265" alt="Image" src="https://github.com/user-attachments/assets/276be3ee-9b68-446c-9104-0efa5a803559" />
+
+
 
 
 

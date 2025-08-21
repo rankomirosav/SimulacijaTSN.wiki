@@ -82,7 +82,7 @@ Sledići dijagram prikazuje brzinu prenosa dolaznog saobraćaja u okviru uoblič
 
 <img width="726" height="265" alt="Image" src="https://github.com/user-attachments/assets/071d055f-eb8a-44da-853d-2f2eae09500d" />
 
-Na sledećem dijagramu je dat prikaz brzine prenosa već oblikovanog izlaznog saobraćaja uobličaivača saobraćaja. Vidimo da je nasumičana promjenjiva brzina prenosa ovde već transformisana u poprilično stabilnu brzinu prenosa.
+Na sledećem dijagramu je dat prikaz brzine prenosa već uobličenog izlaznog saobraćaja uobličaivača saobraćaja. Vidimo da je nasumičana promjenjiva brzina prenosa ovde već transformisana u poprilično stabilnu brzinu prenosa.
 
 <img width="726" height="265" alt="Image" src="https://github.com/user-attachments/assets/2cdbabb5-6b3f-4288-8c58-dafb9a17ba7f" />
 
@@ -109,8 +109,33 @@ Na sledeća dva dijagram prikazaćemo još dijagram koji pokazuje koliko dugo pa
 <img width="726" height="255" alt="Image" src="https://github.com/user-attachments/assets/f3253ec7-8ebb-4d12-9f9d-992582d02b8a" />
 
 
+# Mixing Different Shapers
+
+Cilj eksperimenta miksanje ražličitih uobličavača saobrćaja je da pokaže kako različiti uobličivači se koriste na istoj mreži.
+
+Koristi se ista mrežna topologija kao i dosada. Iako nisu dati dijagrami na sajtu koji bi nam poslužili za usporedbu rezultata, u nastavku ćemo prikazati rezultate koje smo dobili pri reprodukovanoj simulaciji.
+Na narednom djagrmau je dat prikaz brzine prenosa izlaznog sobraćaja na aplikacijonom nivou koda klijenta. Iako su prosječne vrijdnosti iste, vidimo dase brzina mijenja nasumično tokom vremena.
+
+<img width="726" height="265" alt="Image" src="https://github.com/user-attachments/assets/7316f88d-1739-4838-bf8a-8f96dede248a" />
+
+na sledećem dijagramu data je brzina prenosa odlaznog sobraćaja uobličivača sobraćaja u izlaznom mrežnom interfejsu switch-a. vidimo da se razlikuje od prethodnog dijagrama, zbog mjesta njerenja(drugi nivo protokola) i zbog toga sto je saobraćaj već nalazi u switch-u.
+
+<img width="726" height="265" alt="Image" src="https://github.com/user-attachments/assets/ce680414-1592-4204-9d33-17bb9e95d594" />
+
+Na sledećem dijagramu dat je prikaz brzine prenosa već uobličenog saobraćaja u izlaznom mrežnom interfejsu switch-a. Nasumično promjeniva brzina prenosa dolaznog saobraćaja transformiše se u prilično stabilnu brzinu prenosa izlaznog saobraćaja.
+ 
+<img width="726" height="265" alt="Image" src="https://github.com/user-attachments/assets/7d1cc19b-d725-4f08-b201-49da5ac5c69a" />
+
+Na sledećoj slici je prikaz dijagrama koji prikazuje stanja prenosa i stanja kapija , vidimo da se dosta razlikuje u odnosu na ostale, stim da je stanje prenosa slično kao kod ATS.
+
+<img width="1326" height="665" alt="Image" src="https://github.com/user-attachments/assets/7e4e5b60-31de-4f48-9c9c-d2c5c1061923" />
 
 
+
+
+
+
+ 
 
 
 

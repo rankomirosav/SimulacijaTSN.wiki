@@ -65,7 +65,7 @@ Cilj ovog eksperimenta jeste da demonstriramo primjer multicast tokava. Za to ć
 
 <img width="728" height="341" alt="Image" src="https://github.com/user-attachments/assets/c753d091-1bcc-4144-86af-2ebc6895dd4b" />
 
-U ovom eksperimentu nismo dobili rezultate koji bi se mogli vizuelno prikazati već se može vidjeti kako se šalju paketi kada se pokrene simulacija. 
+U ovom eksperimentu nismo dobili rezultate koje bi se mogli vizuelno prikazati već se može vidjeti kako se šalju paketi kada se pokrene simulacija. Čvor **a** će da šalje istovremeno pakete čvorovima **b** i **c**, a oni će dalje te pakete da proslijede svim čvorovima prema kojina imaju uspostavljen tok(pogledati simulaciju). Na taj način svi čvorovi u mreži će zaptimiti pakete od čvora **a**.
 
 
 

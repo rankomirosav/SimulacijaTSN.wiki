@@ -11,8 +11,28 @@ Na sldećem dijagramu dat je prikaz broja primljenih i poslatih paketa.
 
 <img width="728" height="265" alt="Image" src="https://github.com/user-attachments/assets/95dd0821-8634-473f-9510-86f36b72880c" />
 
- dijagram odnosa priljenih i poslatih paketa nije moguće prikazati jer ne postoji  VIDJETI JOŠ ŠTA SA TIM.   !!!!!!!!!!!!!!!!!!
+Da bi smo prikazali dijagram odnosa priljenih i poslatih paketa moramo napraviti neke izmejen u python skripti, arazlog tome je nekompatibilana verzija Pandas metoda. Ukratko narednu liniju:
 
+```
+df = df.append({"title": "quotient", "vectime": tout, "vecvalue": vout}, ignore_index=True)
+
+```
+treba zamijeniti sa:
+
+``` 
+new_row = pd.DataFrame([{"title": "quotient", "vectime": tout, "vecvalue": vout}])
+df = pd.concat([df, new_row], ignore_index=True)
+```
+i pritom naravno dodati na početku skripte:
+
+``` 
+import pandas as pd
+```
+ovo treba ponovit i za naredna dva eksperimenta.
+
+Na sledećem dijagramu je prikazan odnosa priljenih i poslatih paketa.
+
+<img width="728" height="265" alt="Image" src="https://github.com/user-attachments/assets/c0d6f7fa-d1b5-474d-a4b9-52a682c6269c" />
 
 # Automatic Multipath Stream Configuration
 
@@ -21,6 +41,33 @@ U eksperimentu cilj je da demonstriramo automacku konfiguraciju redudantnog toka
 Na sledćem dijagramu dat je prikaz broja primljenih i posaltih paketa.
 
 <img width="728" height="265" alt="Image" src="https://github.com/user-attachments/assets/c2e7061a-9b0c-4354-bcfe-57fa5d1b5fdb" />
+
+Na sledećem dijagramu dat je prikaz odnosa priljenih i poslatih paketa.
+     
+<img width="728" height="265" alt="Image" src="https://github.com/user-attachments/assets/97288c20-6386-4e43-b5ae-138c74f6b0a5" />
+
+# Automatic Stream Configuration with Failure Protection
+
+U u ovom primjeru je cilj da demninstriramo automacku konfiguraciju redudantnog toka zasnovanu na zahtjevima za zaštitu od kvara veza i čvorova. Koristićemo drugačiji automatski konfigurator redundantnog toka koji kao argument prima zahtjeve za zaštitu od kvara veza i čvorova za svaki redundantni tok. Da bi nam barem jedan funkcijonalan put ostao, konfigurator će izračunavati različite puteve koje svaki tok mora koristit kako bi bio zaštićen od bilo kojeg navedenog kvara. Mrežna topologija je data u **.ned** fajlu u skolpu ovog eksperimenta.
+
+Na narednom dijagramu dat je prikaz broja posaltih i primljenih paketa.
+
+<img width="728" height="265" alt="Image" src="https://github.com/user-attachments/assets/6dfb991e-d259-4f8c-bc3d-e15e28730a86" />
+
+Na sledećem dijagramu je prikazan odnosa priljenih i poslatih paketa.
+
+<img width="728" height="265" alt="Image" src="https://github.com/user-attachments/assets/9dfc6bac-7f16-4b05-a12c-7591d4dd1105" />
+
+
+# Multicast Streams with Failure Protection
+
+Cilj ovog eksperimenta jeste da demonstriramo primjer multicast tokava. Za to ćemo koristit TSN mrežu switch-eva, kod kojih se šalje multicast tok korz mrežu od jednod switch-a prema svima ostalima. Topologija mreže za ovaj eksperiment prikazana je na slici ispod.
+
+<img width="728" height="341" alt="Image" src="https://github.com/user-attachments/assets/c753d091-1bcc-4144-86af-2ebc6895dd4b" />
+
+U ovom eksperimentu nismo dobili rezultate koji bi se mogli vizuelno prikazati već se može vidjeti kako se šalju paketi kada se pokrene simulacija. 
+
+
 
 
 

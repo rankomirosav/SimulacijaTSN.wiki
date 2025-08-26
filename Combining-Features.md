@@ -67,6 +67,30 @@ Na sledećem dijagramu dat je uporedni prikaz end-to-end kašnjenja za sva tri s
 <img width="728" height="665" alt="Image" src="https://github.com/user-attachments/assets/4fcf6d16-65e3-42ac-bf44-d4bb4d713240" /> 
 
 
+# Frame Replication with Time-Aware Shaping
+
+Cilj ovoga primjera je da se pokaže kako se može automatski konfigurisati uobličavač zasnovan na vremenu u prisustvu replikacije frejmova.
+Na narednoj slici prikazana je mreža na kojoj će se izvoditi ekspeirment, a sa stoji se iz izvora, destinacije i pet switch-ova.
+
+<img width="1134" height="469" alt="Image" src="https://github.com/user-attachments/assets/55e4e7b7-903e-49e7-9efd-5aa10be37d6c" />
+
+Na narednom dijagramu dat je prikaz broja pimljenih i poslatih paketa.
+
+<img width="728" height="265" alt="Image" src="https://github.com/user-attachments/assets/3f7ba8c4-fb21-40eb-8c25-ad2c5d018211" />
+
+Sledeći dijagram prikazuje omjer primljenih i poslatih paketa.
+
+<img width="1328" height="665" alt="Image" src="https://github.com/user-attachments/assets/6710f33a-4b49-4ec2-ba66-57cf6fde4c7f" />
+
+# In-vehicle Network
+
+
+
+
+
+
+
+
 
 
 

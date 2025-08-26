@@ -80,9 +80,40 @@ Na narednom dijagramu dat je prikaz broja pimljenih i poslatih paketa.
 
 Sledeći dijagram prikazuje omjer primljenih i poslatih paketa.
 
-<img width="1328" height="665" alt="Image" src="https://github.com/user-attachments/assets/6710f33a-4b49-4ec2-ba66-57cf6fde4c7f" />
+<img width="728" height="665" alt="Image" src="https://github.com/user-attachments/assets/6710f33a-4b49-4ec2-ba66-57cf6fde4c7f" />
 
 # In-vehicle Network
+
+Cilj ovog eksperimenta je da pokažemo kombinovane funkcionalnosti Time-Sensitive Networking-a u složenoj mreži unutar vozila. Mreža koristi: time-aware shaping, automatsko raspoređivanje kapija (gate scheduling), odstupanje časovnika (clock drift), sinhronizaciju vremena, credit-based shaping,per-stream filtering i policying, redundanciju tokova, unicast i multicast tokove, zaštitu od prekida veze, preemptiranje frejmova, te cut-through switching. 
+
+Na narednoj slici dat je prikaz mreže koja modelira mrežnu komunikaciju unutar vozila. Mreža se sastoji od nekoliko Ethernet switch-eva povezanih na redudantni način i više krajnjih uređaja na kojima se nalaze aplikacije koje komuniciraju sa drugim uređajima preko više tokova podataka.
+
+<img width="771" height="530" alt="Image" src="https://github.com/user-attachments/assets/05308f13-53de-484e-92b0-a9773bdf0e63" />
+
+Na naredna dva dijagrma ćemo prikazati saobraćaj koji se razmijenio u sličaju standard Ethernet sinulacije za pokvarenu kameru na aplikacijonom nivou na dolaznoj i odlaznoj strani.
+
+<img width="728" height="255" alt="Image" src="https://github.com/user-attachments/assets/6d100a0d-2420-4cf1-ae06-9abf967d81d9" />
+
+<img width="728" height="255" alt="Image" src="https://github.com/user-attachments/assets/f804007e-9ae5-4520-9d71-cfcb47bee80f" />
+
+Za slučaj TSN simulacije  prikazaćemo na narednim dijagrmima u vremensku sihronizaciju u sličaju manualne i automatske konfiguracije.
+
+Na narednom dijagramu je prikazana vremenska sihronizacija za manualnu konfiguraciju.
+
+<img width="728" height="255" alt="Image" src="https://github.com/user-attachments/assets/3e9a59f7-89ef-4cb5-9b69-36f303f797a0" />
+
+Na narednom dijagramu je prikazana vremenska sihronizacija za automatsku konfiguraciju.
+
+<img width="728" height="255" alt="Image" src="https://github.com/user-attachments/assets/213edeb1-4d11-4abc-8831-98df6f6902a9" />
+
+
+
+
+
+
+
+
+
 
 
 

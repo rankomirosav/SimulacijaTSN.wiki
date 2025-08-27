@@ -80,7 +80,7 @@ Na narednom dijagramu dat je prikaz broja pimljenih i poslatih paketa.
 
 Sledeći dijagram prikazuje omjer primljenih i poslatih paketa.
 
-<img width="728" height="665" alt="Image" src="https://github.com/user-attachments/assets/6710f33a-4b49-4ec2-ba66-57cf6fde4c7f" />
+<img width="728" height="265" alt="Image" src="https://github.com/user-attachments/assets/6710f33a-4b49-4ec2-ba66-57cf6fde4c7f" />
 
 # In-vehicle Network
 

@@ -38,6 +38,8 @@ U liniji menja možemo da biramo konfiguraciju, te da kontrolišemo brzinu izvr�
 
 <img width="216" height="62" alt="Image" src="https://github.com/user-attachments/assets/5d645f37-8e77-4e9e-be4a-6712522792aa" />
 
+Nakon što je simulacija završena možemo da vidimo rezultate(grafove) za datu simulaciju u **.anf** fajlu. To radimo tako što na dvoklik(ili desni klik na fajl -> Open With-> OMNeT++ Analysis) otvorimo željeni **.anf** fajl i ako nisu automatski dodani **.sca** i **.vec** fajlovi u Inputs, moženo ih ručno sa "drag and drop" dodati. Fajlovi **.sca** i **.vec** se nalaze u folderu ```results```, koji se automatski formira i popunjava tokom simulacije. U odjeljku Charts se nalaze grafovi za datu simulaciju.   
+
 
 
 

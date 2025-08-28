@@ -1,5 +1,5 @@
 
-Kombinovanje karakteristika ima za cilj da pokaže da karakteristika TSN mreža nisu nezavisne, već da utiču jedan na drugu. Kroz sledeće primjere ćemo pokazati kako se mogu kombinovati različite karakteristike TSN mreže. Primjere je moguće pronaći u inet projektu na sledećoj putanji: ``` inet/showcases/tsn/combiningfeatures/ ```.
+Kombinovanje karakteristika ima za cilj da pokaže da karakteristika TSN mreža nisu nezavisne, već da utiču jedan na drugu. Kroz sledeće primjere ćemo pokazati kako se mogu kombinovati različite karakteristike TSN mreže. Primjere je moguće pronaći u **inet** projektu na sledećoj putanji: ``` inet/showcases/tsn/combiningfeatures/ ```.
 
 
 # Effects of Time Synchronization on Time-Aware Shaping

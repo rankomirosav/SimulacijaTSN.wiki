@@ -1,6 +1,6 @@
 
 Mehanizam za nadzor i filtriranje tokova obezbjeđuje zaštitu od od kršenja propusnog opsega, neispravnog uređaja itd. To je mehanizam koji otklanja okvire koji sadrže neki tip greške i na taj način obezbijeđuje zadržavanje geške, tj. spriječava njeno propagiranje dalje kroz mrežu. U nastavku ćemo odraditi tri primjera za nadzor i filtriranje tokova.
-Svi primjeri nalaze se u inet projektu na putanji: ```inet/showcases/tsn/streamfiltering```, savjet je da se folderi od svakog primjera za ovaj eksperiment prekopiraju u novi projekati i tu pokrenu. Ako se radi na ovaj način biće još samo potrebno da se promjene nazivi paketa u **.ned** fajlovima i to samo u slučaju ako se i oni prekopiraju.
+Svi primjeri nalaze se u inet projektu na putanji: ```inet/showcases/tsn/streamfiltering```. 
 
 # Token Bucket based Policing
 

@@ -28,7 +28,7 @@ i pritom naravno dodati na početku skripte:
 ``` 
 import pandas as pd
 ```
-ovo treba ponovit i za naredna dva eksperimenta.
+ovo treba ponoviti i za naredna dva eksperimenta.
 
 Na sledećem dijagramu je prikazan odnosa primljenih i poslatih paketa.
 

@@ -1,5 +1,5 @@
 
-Time Synchronization(Vremenska Sihronizacija) ima za cilj da uskladi nezavisne časovnike u mreži. Razlog tome, iako su u početku tajmeri tačno podešeni i usklađeni oni s vremenom odklizuju jedan od drugog. U **inet** paketu su data dva eksperimenta koja prikazuju vremensku sihronizaciju, a to su: Clock Drift i Using gPTP.
+Time Synchronization(Vremenska Sihronizacija) ima za cilj da uskladi nezavisne časovnike u mreži. Razlog tome, iako su u početku tajmeri tačno podešeni i usklađeni oni s vremenom odklizuju jedan od drugog. U **inet** paketu su data dva eksperimenta koja prikazuju vremensku sihronizaciju, a to su: Clock Drift i Using gPTP. U inet projektu ovi ekperimenti se mogu pronaći na sledećoj putanji: ``` inet/showcases/tsn/timesynchronization/ ```.
 
 # Clock Drift(Odstupanje časovnika)
 U ovom eksperimentu cilj prikazati problem odstupanja časovnika, te mehanizme koji periodično podešavaju časovnike u mreži kako bi ostali dovoljno uskljđeni međusobno.

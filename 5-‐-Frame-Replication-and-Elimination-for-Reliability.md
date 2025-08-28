@@ -1,5 +1,5 @@
 
-Cilj ovog eksperimenta jeste da pokaže kako replikacija frame-ova(okvira) omogućava otpornost na greška bez potrebe za failover-om(mehanizam ili proces koji omogućava da sistem automatski pređe na rezervni resurs kada primarni resurs zakaže ili prestane da radi), tako što će duplirati okvire i slati ih preko više različitih putanja. Na prijemnoj strani će se eliminisati duplirani okviri bez da se u to uključuju viši slojevi protokola. Naredni primjeri omogućavaju replikaciju frejmova, putanja u inet projektu do ovog eksperimenta je sledeća: ``` inet/showcases/tsn/framereplication/ ``` .
+Cilj ovog eksperimenta jeste da pokaže kako replikacija frame-ova(okvira) omogućava otpornost na greška bez potrebe za failover-om(mehanizam ili proces koji omogućava da sistem automatski pređe na rezervni resurs kada primarni resurs zakaže ili prestane da radi), tako što će duplirati okvire i slati ih preko više različitih putanja. Na prijemnoj strani će se eliminisati duplirani okviri bez da se u to uključuju viši slojevi protokola. Naredni primjeri omogućavaju replikaciju frejmova, putanja u **inet** projektu do ovog eksperimenta je sledeća: ``` inet/showcases/tsn/framereplication/ ``` .
 
 # Manual Stream Configuration
 

@@ -48,7 +48,7 @@ Na sledećem dijagramu dat je prikaz odnosa priljenih i poslatih paketa.
 
 # Automatic Stream Configuration with Failure Protection
 
-U u ovom primjeru je cilj da demonstriramo automatsku konfiguraciju redudantnog toka zasnovanu na zahtjevima za zaštitu od kvara veza i čvorova. Koristićemo drugačiji automatski konfigurator redundantnog toka koji kao argument prima zahtjeve za zaštitu od kvara veza i čvorova za svaki redundantni tok. Da bi nam barem jedan funkcijonalan put ostao, konfigurator će izračunavati različite puteve koje svaki tok mora koristit kako bi bio zaštićen od bilo kojeg navedenog kvara. Mrežna topologija je data u **.ned** fajlu u skolpu ovog eksperimenta.
+U ovom primjeru je cilj da demonstriramo automatsku konfiguraciju redudantnog toka zasnovanu na zahtjevima za zaštitu od kvara veza i čvorova. Koristićemo drugačiji automatski konfigurator redundantnog toka koji kao argument prima zahtjeve za zaštitu od kvara veza i čvorova za svaki redundantni tok. Da bi nam barem jedan funkcijonalan put ostao, konfigurator će izračunavati različite puteve koje svaki tok mora koristit kako bi bio zaštićen od bilo kojeg navedenog kvara. Mrežna topologija je data u **.ned** fajlu u skolpu ovog eksperimenta.
 
 Na narednom dijagramu dat je prikaz broja posaltih i primljenih paketa.
 

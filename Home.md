@@ -8,7 +8,7 @@ Cilj ovog projektnog zadatka je da se instalira OMNeT++ sa pratećim INET paketo
 
 # Instalcija OMNeT++ simulatora i INET frameworka
 
-Prije nego što krenmo u instalaciju simulacijskog okruženja potrebno je da inastaliramo opp_env Package Manager, alat koji automatizuje instalaciju OMNeT++ simulacijskog okruženja i pratećih paketa. Potrebno je napomenuti da nam je za instalaciju potrebana stabilna internet konekcija.
+Prije nego što krenemo u instalaciju simulacijskog okruženja potrebno je da inastaliramo opp_env Package Manager, alat koji automatizuje instalaciju OMNeT++ simulacijskog okruženja i pratećih paketa. Potrebno je napomenuti da nam je za instalaciju potrebana stabilna internet konekcija.
 Prvi korak u instalciji jeste da se na računaru naprvi prostor za fajlove:
 
 ```

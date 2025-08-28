@@ -1,6 +1,6 @@
 
 Cilj ovog eksperimenta je da pokaže kako automatski podesiti kapije. U time-aware uobličavanju, rasporedi otvaranja i zatvaranja kapija mogu se navesti ručno, tj. možemo specificirati kako i kada se kapije otvaraju/zatvaraju. U složenim situacijama ručno podešavanje postaje nemoguće pa se pribjegava automatskom, korištenjem konfiguratora rasporeda kapija(gate-ova). Ono što je potrebno navesti jeste ogrničenje za različite kategorije saobraćaja, kao što je maksimalno kašnjenje itd. Konfigiurator onda prema tim ograničenjima automatski računa i konfuguriše raspored kapija. 
-u ovom eksperimentiu proćemo kroz tri konfiguratira rasporeda gate-ova.
+u ovom eksperimentiu proćemo kroz tri konfiguratira rasporeda gate-ova. U **inet** projektu ovaj eksperiment se može pronaći na putanji: ``` inet/showcases/tsn/gatescheduling/ ```.
 
 # Eager Gate Schedule Configuration
 

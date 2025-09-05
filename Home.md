@@ -30,11 +30,11 @@ Simulacijono okruženje pokrećemo tako što se pozicijoniramo u radni direktori
 Projekat u OMNeT++ simulatoru kreiramo na tako što idemo: File -> New -> OMNeT++ Project, u otvorenom novom prozoru unesemo ime projekta i lokaciju na koju ga želimo smjestiti.
 Da bi INET framework bio dostupan u projektu, potrebno ga je uključiti, a to radimo tako što idemo: desni klik na projekat -> Properties -> OmNeT++ -> Project References i onda izaberemo ```inet``` projekat za referencu.
 
-Da bi smo izvršili reprodukciju eksperimenata najbolji savjet je da foldere koji sadrže eksperimente koji nam trebaju prekopiramo u novi projekta s ciljem da uvijek imamo originalnu verziju primjera, a tako ćemo napraviti i ovde. Nakon što bildamo projekat(desni klik na sam projekat -> Build Project), mozemo ga i pokrenuti da izvršimo simulaciju. To radimo tako što idemo: deski klik na **.ini** fajl -> Run As -> OMNeT++ Simulation, nakon ovoga otvara se novi prozor u kome možemo izvršavati simulaciju, definisanu datom konfiguracijom(može biti i više konfiguracija) u **.ini** fajlu. Na narednoj slici prikazan je Qtenv przor u kojem izvršavamo simulaciju.
+Da bi smo izvršili reprodukciju eksperimenata najbolji savjet je da foldere koji sadrže eksperimente koji nam trebaju prekopiramo u novi projekta s ciljem da uvijek imamo originalnu verziju primjera, a tako ćemo napraviti i ovde. Nakon što bildamo projekat(desni klik na sam projekat -> Build Project), možemo ga i pokrenuti da izvršimo simulaciju. To radimo tako što idemo: deski klik na **.ini** fajl -> Run As -> OMNeT++ Simulation, nakon ovoga otvara se novi prozor u kome možemo izvršavati simulaciju, definisanu datom konfiguracijom(može biti i više konfiguracija) u **.ini** fajlu. Na narednoj slici prikazan je Qtenv przor u kojem izvršavamo simulaciju.
 
 <img width="858" height="324" alt="Image" src="https://github.com/user-attachments/assets/97d3b957-c482-4032-b687-34dd4ef99f65" />
 
-U liniji menja možemo da biramo konfiguraciju, te da kontrolišemo brzinu izvršavanja, zaustavimo ili ponovo pokrenemo simulaciju, date komande su prikazane sa slici ispod.
+U liniji menija možemo da biramo konfiguraciju, te da kontrolišemo brzinu izvršavanja, zaustavimo ili ponovo pokrenemo simulaciju, date komande su prikazane sa slici ispod.
 
 <img width="216" height="62" alt="Image" src="https://github.com/user-attachments/assets/5d645f37-8e77-4e9e-be4a-6712522792aa" />
 

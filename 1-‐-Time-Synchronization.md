@@ -16,7 +16,7 @@ Na sledećoj slici dat je primjer TSN mreže na koju će se primjenjivati razli�
 <img width="714" height="265" alt="Image" src="https://github.com/user-attachments/assets/b4e00d9b-5095-46ae-bef7-21e098e39dd1" />
 
 ## ConstantClockDriftOutOfBandSync
-Časovnici imaju konstantno odstupanje, kao u prethodnoj konfiguraciji, ali su sinhronizovani out-of-band mehanizmom. Specificirana je mala nasumična greška vremena za sihronizaciju tako da časvnici neće biti savršeno usklađeni. Na narednoj slici prikazane su razlike u vremenu(zumirano), sa slike vidimo da switch1 ima konstantnu stopu odstupanja u odnosu na vrijeme simulacije, na početku simulacije časovnici imaju različitu stopu odstupanja, nakon prvog događaja sihronizacije, svi časovnici će imati istu stopu odstupanja kao časovnik switch1.
+Časovnici imaju konstantno odstupanje, kao u prethodnoj konfiguraciji, ali su sinhronizovani out-of-band mehanizmom. Specificirana je mala nasumična greška vremena za sihronizaciju tako da časovnici neće biti savršeno usklađeni. Na narednoj slici prikazane su razlike u vremenu(zumirano), sa slike vidimo da switch1 ima konstantnu stopu odstupanja u odnosu na vrijeme simulacije, na početku simulacije časovnici imaju različitu stopu odstupanja, nakon prvog događaja sihronizacije, svi časovnici će imati istu stopu odstupanja kao časovnik switch1.
 
 <img width="714" height="265" alt="Image" src="https://github.com/user-attachments/assets/f3173ce2-70aa-4a6b-b26f-339a407ff9d5" />
 

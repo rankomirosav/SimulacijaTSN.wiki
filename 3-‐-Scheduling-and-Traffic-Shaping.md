@@ -136,7 +136,8 @@ Na sledećem dijagramu dat je prikaz dužine redova uobličavača saobraćaja u 
 
 Sledeći dijagram prikazuje odnose između broja kredita, stanja vrata algoritma za izbor prenosa zasnovan na kreditima i stanja prenosa izlaznog mrežnog interfejsa za  obe klase saobraćaja( best effort i video).
 
-<img width="726" height="265" alt="Image" src="https://github.com/user-attachments/assets/83e32054-c0c0-4c00-b30a-7cdc8483ef87" />
+<img width="723" height="265" alt="image" src="https://github.com/user-attachments/assets/fe66eed8-a0dd-49c4-aa5b-26e39660791e" />
+
 
 U narednom dijagramu dat je prikaz brzine prenosa dolaznog sobraćaja na aplikacionom nivou kod servera. Zbog mjeranja na različitim slojevima protokola, imamo da je brzina prenosa nešto manja nego u slučaju izlaznog sobraćaja odgovarajućeg uobličavača.
 

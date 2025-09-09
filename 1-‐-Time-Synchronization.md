@@ -31,7 +31,7 @@ Na sledećoj slici dat je primjer TSN mreže na koju će se primjenjivati razli�
 <img width="714" height="265" alt="Image" src="https://github.com/user-attachments/assets/01391ffe-ee7e-42b7-a275-23fa66d95e58" />
 
 ## RandomClockDriftGptpSync
-Časovnici imaju periodično promjenjivo nasumično odstupanje(imaju iste stope odstupanja kao u prethodna dva slučaja), a sinhronizovani su sa master časovnikom uz pomoć gPTP-a(Generic Precision Time Protocol). To je protokol koji mjeri kašnjenje pojedinačnih veza i šalje vrijeme master časovnika kroz mrežu pomoću spanning tree strukture. Na narednoj slici vidimo da časovnik switch1 ima periodično promjenjivu nasumičnu stopu odstupanja, dok se ostali časovnici sihronizuji sa njim.
+Časovnici imaju periodično promjenjivo nasumično odstupanje(imaju iste stope odstupanja kao u prethodna dva slučaja), a sinhronizovani su sa master časovnikom uz pomoć gPTP-a(Generalized Precision Time Protocol). To je protokol koji mjeri kašnjenje pojedinačnih veza i šalje vrijeme master časovnika kroz mrežu pomoću spanning tree strukture. Na narednoj slici vidimo da časovnik switch1 ima periodično promjenjivu nasumičnu stopu odstupanja, dok se ostali časovnici sihronizuji sa njim.
 
 <img width="714" height="265" alt="Image" src="https://github.com/user-attachments/assets/f7130558-0e2d-4298-82cd-a79c8ceabbef" />
 
